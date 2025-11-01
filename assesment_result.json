@@ -1,0 +1,7 @@
+{
+    "Test Case 1: SpellCheckApp Tests - should suggest correct spelling for a misspelled word": "TEST_STATUS_SUCCESS",
+    "Test Case 2: SpellCheckApp Tests - should not suggest anything for correctly spelled words": "TEST_STATUS_SUCCESS",
+    "Test Case 3: SpellCheckApp Tests - should suggest correct spelling for multiple misspelled words": "TEST_STATUS_SUCCESS",
+    "Test Case 4: SpellCheckApp Tests - should handle empty text input gracefully": "TEST_STATUS_SUCCESS",
+    "Test Case 5: SpellCheckApp Tests - should handle case-insensitive spell checking": "TEST_STATUS_SUCCESS"
+}
